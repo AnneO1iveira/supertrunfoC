@@ -6,7 +6,7 @@ char codigoEstado1[4];
 char cidade1[50];
 int populacao1;
 float area1;
-double pib1;
+float pib1;
 int pontosTuristicos1;
 
 char estado2[3];
@@ -14,7 +14,7 @@ char codigoEstado2[4];
 char cidade2[50];
 int populacao2;
 float area2;
-double pib2;
+float pib2;
 int pontosTuristicos2;
 
 printf("Vamos começar com a carta 1!\n");
@@ -47,10 +47,10 @@ scanf("%d", &populacao2);
 printf("Digite a área da cidade: \n");
 scanf("%f", &area2);
 printf("Digite o PIB da cidade: \n");
-scanf("%f", &pib2);
+scanf("%F", &pib2);
 printf("Digite o número de pontos turísticos da cidade: \n");
 scanf("%d", &pontosTuristicos2);
 
-printf("\nCarta 1\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %f km²\nPIB: %f bilhões de reais\nNúmero de pontos turísticos: %d\n", estado1, codigoEstado1, cidade1, populacao1, area1, pib1, pontosTuristicos1);
-printf("\nCarta 2\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %f km²\nPIB: %f bilhões de reais\nNúmero de pontos turísticos: %d\n", estado2, codigoEstado2, cidade2, populacao2, area2, pib2, pontosTuristicos2);
+printf("\nCarta 1\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\n", estado1, codigoEstado1, cidade1, populacao1, area1, pib1, pontosTuristicos1);
+printf("\nCarta 2\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\n", estado2, codigoEstado2, cidade2, populacao2, area2, pib2, pontosTuristicos2);
 }
