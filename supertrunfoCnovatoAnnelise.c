@@ -62,6 +62,6 @@ pibPerCapita1 = pib1 / populacao1;
 pibPerCapita2 = pib2 / populacao2;
 
 //Exibindo os resultados
-printf("\nCarta 1\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos:\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais %d\n", estado1, codigoEstado1, cidade1, populacao1, area1, pib1, pontosTuristicos1, densidadePopulacional1, pibPerCapita1);
-printf("\nCarta 2\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos:\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais %d\n", estado2, codigoEstado2, cidade2, populacao2, area2, pib2, pontosTuristicos2, densidadePopulacional1, pibPerCapita2);
+printf("\nCarta 1\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais \n", estado1, codigoEstado1, cidade1, populacao1, area1, pib1, pontosTuristicos1, densidadePopulacional1, pibPerCapita1);
+printf("\nCarta 2\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais \n", estado2, codigoEstado2, cidade2, populacao2, area2, pib2, pontosTuristicos2, densidadePopulacional2, pibPerCapita2);
 }
