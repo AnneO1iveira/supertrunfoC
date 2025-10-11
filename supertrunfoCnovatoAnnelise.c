@@ -81,7 +81,7 @@ int resultSuperPoder = 0;
 printf("\nComparação de Cartas: \n");
 if (populacao1 > populacao2){
     resultPopulacao = 1;
-SP    printf("População: Carta 1 venceu (%i)\n", resultPopulacao);
+    printf("População: Carta 1 venceu (%i)\n", resultPopulacao);
 } else {
     printf("População: Carta 2 venceu (%i)\n", resultPopulacao);
 }
