@@ -51,7 +51,7 @@ scanf("%d", &populacao2);
 printf("Digite a área da cidade: \n");
 scanf("%f", &area2);
 printf("Digite o PIB da cidade: \n");
-scanf("%F", &pib2);
+scanf("%f", &pib2);
 printf("Digite o número de pontos turísticos da cidade: \n");
 scanf("%d", &pontosTuristicos2);
 
