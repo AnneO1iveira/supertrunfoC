@@ -8,6 +8,8 @@ int populacao1;
 float area1;
 float pib1;
 int pontosTuristicos1;
+float densidadePopulacional1;
+float pibPerCapita1;
 
 char estado2[3];
 char codigoEstado2[4];
@@ -16,6 +18,8 @@ int populacao2;
 float area2;
 float pib2;
 int pontosTuristicos2;
+float densidadePopulacional2;
+float pibPerCapita2;
 
 printf("Vamos começar com a carta 1!\n");
 
@@ -51,6 +55,13 @@ scanf("%F", &pib2);
 printf("Digite o número de pontos turísticos da cidade: \n");
 scanf("%d", &pontosTuristicos2);
 
-printf("\nCarta 1\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\n", estado1, codigoEstado1, cidade1, populacao1, area1, pib1, pontosTuristicos1);
-printf("\nCarta 2\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\n", estado2, codigoEstado2, cidade2, populacao2, area2, pib2, pontosTuristicos2);
+//Calculando Densidade Populacional e PIB Per Capita
+densidadePopulacional1 = populacao1 / area1;
+densidadePopulacional2 = populacao2 / area2;
+pibPerCapita1 = pib1 / populacao1;
+pibPerCapita2 = pib2 / populacao2;
+
+//Exibindo os resultados
+printf("\nCarta 1\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos:\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais %d\n", estado1, codigoEstado1, cidade1, populacao1, area1, pib1, pontosTuristicos1, densidadePopulacional1, pibPerCapita1);
+printf("\nCarta 2\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos:\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais %d\n", estado2, codigoEstado2, cidade2, populacao2, area2, pib2, pontosTuristicos2, densidadePopulacional1, pibPerCapita2);
 }
