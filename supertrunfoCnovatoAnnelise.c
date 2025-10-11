@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(){
-char estado1[3];
+char estado1[];
 char codigoEstado1[4];
 char cidade1[50];
 unsigned long int populacao1;
@@ -11,7 +11,7 @@ int pontosTuristicos1;
 float densidadePopulacional1;
 float pibPerCapita1;
 
-char estado2[3];
+char estado2[];
 char codigoEstado2[4];
 char cidade2[50];
 unsigned long int populacao2;
