@@ -4,7 +4,7 @@ int main(){
 char estado1[3];
 char codigoEstado1[4];
 char cidade1[50];
-int populacao1;
+unsigned long int populacao1;
 float area1;
 float pib1;
 int pontosTuristicos1;
@@ -14,7 +14,7 @@ float pibPerCapita1;
 char estado2[3];
 char codigoEstado2[4];
 char cidade2[50];
-int populacao2;
+unsigned long int populacao2;
 float area2;
 float pib2;
 int pontosTuristicos2;
@@ -61,7 +61,66 @@ densidadePopulacional2 = populacao2 / area2;
 pibPerCapita1 = pib1 / populacao1;
 pibPerCapita2 = pib2 / populacao2;
 
-//Exibindo os resultados
-printf("\nCarta 1\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais \n", estado1, codigoEstado1, cidade1, populacao1, area1, pib1, pontosTuristicos1, densidadePopulacional1, pibPerCapita1);
-printf("\nCarta 2\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais \n", estado2, codigoEstado2, cidade2, populacao2, area2, pib2, pontosTuristicos2, densidadePopulacional2, pibPerCapita2);
+// Calculando Super Poder
+float superPoder1 = populacao1 + area1 + pib1 + pontosTuristicos1 + pibPerCapita1 - densidadePopulacional1;
+float superPoder2 = populacao2 + area2 + pib2 + pontosTuristicos2 + pibPerCapita2 - densidadePopulacional2;
+
+//Exibindo as cartas
+printf("\nCarta 1\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais \nSuper Poder: %.2f\n", estado1, codigoEstado1, cidade1, populacao1, area1, pib1, pontosTuristicos1, densidadePopulacional1, pibPerCapita1, superPoder1);
+printf("\nCarta 2\nEstado: %s\nCódigo: %s\nNome da cidade: %s\nPopulaçao: %d\nÁrea: %.2f km²\nPIB: %.2f bilhões de reais\nNúmero de pontos turísticos: %d\nDensidade Populacional: %.2f hab/km²\nPIB Per Capita: %.2f reais \nSuper Poder: %.2f\n", estado2, codigoEstado2, cidade2, populacao2, area2, pib2, pontosTuristicos2, densidadePopulacional2, pibPerCapita2, superPoder2);
 }
+
+// Comparando atributos
+int resultPopulacao = 0;
+int resultArea = 0;
+int resultPib = 0;
+int resultPontos = 0;
+int resultDensidade = 0;
+int resultPibPerCapita = 0;
+int resultSuperPoder = 0;
+
+
+if (populacao1 > populacao2){
+    resultPopulacao = 1;
+    printf("População: Carta 1 venceu (%i)\n");
+} else {
+    printf("População: Carta 2 venceu (%i)\n");
+}
+if (area1 > area2){
+    resultArea = 1;
+    printf("Área: Carta 1 venceu (%i)\n");
+} else {
+    printf("Área: Carta 2 venceu (%i)\n");
+}
+if (pib1 > pib2){
+    resultPib = 1;
+    printf("PIB: Carta 1 venceu (%i)\n");
+} else {
+    printf("PIB: Carta 2 venceu (%i)\n");
+}
+if (pontosTuristicos1 > pontosTuristicos2){
+    resultPontos = 1;
+    printf("Pontos Turísticos: Carta 1 venceu (%i)\n");
+} else {
+    printf("Pontos Turísticos: Carta 2 venceu (%i)\n");
+}
+if (densidadePopulacional1 < densidadePopulacional2){
+    resultDensidade = 1;
+    printf("Densidade Populacional: Carta 1 venceu (%i)\n");
+} else {
+    printf("Densidade Populacional: Carta 2 venceu (%i)\n");
+}
+if (pibPerCapita1 > pibPerCapita2){
+    resultPibPerCapita = 1;
+    printf("PIB Per Capita: Carta 1 venceu (%i)\n");
+} else {
+    printf("PIB Per Capita: Carta 2 venceu (%i)\n");
+}
+if (superPoder1 > superPoder2) {
+    resultSuperPoder = 1;
+    printf("Super Poder: Carta 1 venceu (%i)\n");
+} else {
+    printf("Super Poder: Carta 2 venceu (%i)\n");
+}
+
+
