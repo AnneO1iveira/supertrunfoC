@@ -79,7 +79,7 @@ int resultDensidade = 0;
 int resultPibPerCapita = 0;
 int resultSuperPoder = 0;
 
-
+printf("Comparação de Cartas: \n");
 if (populacao1 > populacao2){
     resultPopulacao = 1;
     printf("População: Carta 1 venceu (%i)\n");
